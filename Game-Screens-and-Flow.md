@@ -13,7 +13,7 @@ Pressing this will take players into a game, beginning at the game screen, Ocean
 Upon winning a game a player will have their named added to the high scores. Here you can see a list of all the players that have won, along with their win count.
 
 #####Settings
-Basic game settings are modified here such as volume, resolution, mouse speed and etc.
+Basic game settings are modified here such as volume, resolution, graphics quality, mouse speed and etc.
 
 #####Credits
 All of the team members names and roles are displayed here.
