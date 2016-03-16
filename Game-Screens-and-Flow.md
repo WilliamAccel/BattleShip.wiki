@@ -20,6 +20,6 @@ All of the team members names and roles are displayed here.
 
 ## Game Screens
 ### Ocean Grid
-Here is where players position their ships and place hit markers after enemy turns.
+Once a new game has began the player is taken to this screen. Here is where players position their ships and place hit markers after enemy turns.
 ### Target Grid
 Players chart the history of their shots here, marking all of their hits and misses on enemy ships.
