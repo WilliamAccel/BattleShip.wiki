@@ -1,5 +1,3 @@
-# Gameplay
-
 ## Player assets
 Each player starts the game with 5 ships of varying length and a grid.
 
