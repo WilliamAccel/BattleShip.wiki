@@ -1,6 +1,6 @@
 Welcome to the BattleShip wiki!  
 
-## Table of Contents:
+### Table of Contents:
 
 [Team and Title Details](https://github.com/WilliamAccel/BattleShip/wiki/Team-and-Title-Details) <br/>
 [Theme & Design](https://github.com/WilliamAccel/BattleShip/wiki/Theme-&-Design) <br />
