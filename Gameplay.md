@@ -1,5 +1,12 @@
 ## Player assets
-Each player starts the game with 5 ships of varying length and a grid.
+Each player starts the game with 5 ships of varying length and a grid.  
+
+The ships are
+* Patrol Boat (length 2)
+* Submarine (length 3)
+* Destroyer (length 3)
+* Battleship (length 4)
+* Aircraft carrier (length 5)
 
 ## Setup
 * The game begins with a secret setup phase where each player places their ships on the grid.
