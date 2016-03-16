@@ -15,8 +15,8 @@ The ships are
 
 ## Turn progression
 * Players then take turns calling out a coordinate.  
-* If another player has a ship that is placed over that coordinate it is hit and both players notified. 
-* Once a ship has taken taken hits at each coordinate it occupies it is sunk and both players are notified what ship was sunk.
+* If a player other than the caller has a ship that is placed over that coordinate it is hit and all players notified. 
+* Once a ship has taken taken hits at each coordinate it occupies it is sunk and all players are notified what ship was sunk.
 
 ## Win conditions
-Once a all a players ships are sunk the game is over and the player with remaining ships is the winner. 
+Once a all a players ships are sunk the game is over and the player with the most ships remaining is the winner. 
