@@ -1,5 +1,5 @@
 ### Wednesday 12:30pm 
-Group 1
+03-group-01
 - Gavin Rossiter 
  - ID: 100855572
  - email: rossiter.gavin@gmail.com  
@@ -8,7 +8,7 @@ Group 1
  - email:
 - William Jackson 
  - ID: 7646135 
- - email: 
+ - email: billy.jackson768@gmail.com
 - Matthew Germon 
  - ID: 7617844  
  - email:
