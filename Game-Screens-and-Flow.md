@@ -18,7 +18,7 @@ Basic game settings are modified here such as volume, resolution, graphics quali
 #####Credits
 All of the team members names and roles are displayed here.
 
-## Game Screens
+## Game Screen
 ### Ocean Grid
 Once a new game has began the player is taken to this screen. Here is where players position their ships and place hit markers after enemy turns.
 ### Target Grid
