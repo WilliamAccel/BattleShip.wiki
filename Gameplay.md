@@ -19,4 +19,4 @@ The ships are
 * Once a ship has taken taken hits at each coordinate it occupies it is sunk and all players are notified what ship was sunk.
 
 ## Win conditions
-Once a all a players ships are sunk the game is over and the player with the most ships remaining is the winner. 
+Once all players ships are sunk the game is over and the player with the most ships remaining is the winner. 
