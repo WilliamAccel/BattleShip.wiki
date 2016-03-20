@@ -77,6 +77,11 @@ Image file types, .jpg/.jpeg, .gif, .png files.
 * .gif - Quality varies in degrees based on colour palette, more = larger file size but higher quality, less = smaller file size, but lower quality. Animation may be possible to represent, but may not be optimal if it isn't considered, so may be best to avoid it.
 * .png - Highest quality, also often the more larger file sizes of the three. If space isn't an issue for images, this would be the recommended option.
 
+## Fonts
+Military themed fonts, such as ones seen on military cargo, typewriter
+
+Sci-Fi fonts 
+
 ## Attainment
 
 No budget = look for free material that is copyright/royalty free, proper accreditation to the creators of material
@@ -88,4 +93,5 @@ Sound:
 
 Images:
 * No budget = Online search on google for images, ensure they are copyright free as to not infringe. Consider taking own photos with one's camera.
-* Small budget = 
+* Small budget = Purchasing of images, hiring of camera crew to make asset images as required, amateur or student, preferably pay them.
+* Large budget = Use of professional camera for assets.
