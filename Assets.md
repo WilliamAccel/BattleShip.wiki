@@ -50,13 +50,17 @@ Audio quality plays a major role in the size of files of the entire project. Thi
 ### Bit Rate
 The bit rate is simply a integer range determined by bit value. In a 16-bit, this ranges from −32,768 to 32,767. These bit rates combine to make a soundwave, with 0 being silence, and the positive and negative values being the changes in sound. The higher the bit rate, the more detailed and more accurately captured in degress of loudness is the soundwave.
 
+Highest used in current recordings is 24-bit ranging from −8,388,608 to +8,388,607, would take up too much space in the project.
+
 ### Sample Rate
 The sample rate determines how many bit rate values are within a second. The higher the Sample Rate, the more accurately it can draw a soundwave in time. This is written in KiloHertz - kHz
 
 Example of file types:
-* MP3
+* MP3 - 320kbps (kilobits per second)
 * CD - 16bit 44.1kHz
+* .WAV - variable, can be low or high quality.
 
+More information on how data size and quality can be found in the following link:
 [Audio File sizes by Bit & Sample Rates](http://www.audiomountain.com/tech/audio-file-size.html)
 
 ## Images
