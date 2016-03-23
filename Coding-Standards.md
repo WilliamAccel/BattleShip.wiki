@@ -1,0 +1,1 @@
+TODO: Investigate coding standard from DSP, C++ style not completely applicable? So also investigate Microsoft or other conventions maybe from Object Oriented programming (unit done in C#).
