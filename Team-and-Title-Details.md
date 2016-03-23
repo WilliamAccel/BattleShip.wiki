@@ -3,6 +3,7 @@
 - Gavin Rossiter 
  - ID: 100855572
  - email: rossiter.gavin@gmail.com  
+ - student email: 100855572@student.swin.edu.au
 - Kagesan Jeyendran 
  - ID: 204224x  
  - email: kage91@live.com
