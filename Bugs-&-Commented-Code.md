@@ -16,7 +16,7 @@ line 127 ` SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 
 line 140 ` SwinGame.DrawText("Settings", Color.White, GameFont("ArialLarge"), 50, 50)` <br>
 line 173 ` SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT)` <br>
 
-DeploymentController.vb
+DeploymentController.vb<br>
 line 118 `SwinGame.DrawText("U/D", Color.Gray, GameFont("Menu"), UP_DOWN_BUTTON_LEFT, TOP_BUTTONS_TOP)` <br>
 line 119 `SwinGame.DrawText("L/R", Color.White, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP)` <br>
 line 122 `SwinGame.DrawText("L/R", Color.White, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP)` <br>
