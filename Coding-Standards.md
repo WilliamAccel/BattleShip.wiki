@@ -1,5 +1,5 @@
-//Looking good, working on updates. - Billy
-//Should we elaborate or include examples from the msdn reference? 
+//Looking good, working on updates. - Billy <br>
+//Maybe we can elaborate or include examples from the msdn reference? 
 
 // Check my contributions and see update this please Billy :)
 
@@ -8,6 +8,9 @@
 
 ### Naming Conventions
 
+We will adhere to camelCase name formatting, except for capitalized classes and functions.
+
+To add clarity we will use a familiar name suffix system as used by Markus Lumpe in COS30008 Data Structures and Patterns. 
 ######Prefix: name type <br>
 l: local <br>
 g: global <br>
