@@ -1,1 +1,33 @@
-TODO: Investigate coding standard from DSP, C++ style not completely applicable? So also investigate Microsoft or other conventions maybe from Object Oriented programming (unit done in C#).
+// Check my contributions and see update this please Billy :)
+
+// TODO: Investigate coding standard from DSP, C++ style not completely applicable? So also investigate 
+// Microsoft or other conventions maybe from Object Oriented programming (unit done in C#).
+
+
+l: local
+g: global
+a: function argument
+f: class field
+    
+Everything else follows the C# coding standard found here
+https://msdn.microsoft.com/en-us/library/ff926074.aspx
+
+In summary:
+Camel case
+Brackets on new lines
+Capitalize classes and functions
+Implicitly type local variables
+
+eg.
+
+var char gglobal = 'c';
+
+public class Class
+{
+    public int ffield = 0;
+    
+    void MemberFunction(string astringArgument)
+    {
+        var llocal = new SomeOtherClass();
+    }
+};
