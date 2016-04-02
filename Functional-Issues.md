@@ -7,7 +7,7 @@ Down Arrow and right arrow is missing. What exactly are the functions meant to m
 Pressing GO button with a ship selected removes said ship, so game can't start.
 Mouse position for placing ships off by 3 squares, +y direction, this won't allow ships to be put in ALL available places, with the mouse even going off the program window.
 
-Audio isn't organised, simply playing only the sound file as is, not mixed to sound somewhat realistically occuring and sequential, as audio is played and then waits for the audio file to finish before playing the next audio file. 
+Audio isn't organised, simply playing only the sound file as is, not mixed to sound somewhat realistically occuring and is played sequentially, as audio is played and then waits for the audio file to finish before playing the next audio file. 
 
 HUD of Losing and Winning screen streched vertically from the centre of the scree to below the screen. Font choice is tacky, not even suited to the aesthetic style of the program!
 
