@@ -20,14 +20,16 @@ Implicitly type local variables
 
 eg.
 
-    var char gglobal = 'c';
+'''c#
+    var char gGlobal = 'c';
 
     public class Class
     {
-        public int ffield = 0;
+        public int fField = 0;
 
         void MemberFunction(string astringArgument)
         {
-            var llocal = new SomeOtherClass();
+            var lLocal = new SomeOtherClass();
         }
     };
+'''
