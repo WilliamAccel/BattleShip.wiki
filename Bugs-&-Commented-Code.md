@@ -29,5 +29,5 @@ line 139 `SwinGame.DrawText(sn.ToString(), Color.Black, GameFont("Courier"), SHI
 line 146 `SwinGame.FillRectangle(Color.LightBlue, PLAY_BUTTON_LEFT, PLAY_BUTTON_TOP, PLAY_BUTTON_WIDTH, PLAY_BUTTON_HEIGHT)` <br>
 line 147 `SwinGame.DrawText("PLAY", Color.Black, GameFont("Courier"), PLAY_BUTTON_LEFT + TEXT_OFFSET, PLAY_BUTTON_TOP)` <br>
 
-UtilityFunctions.vb
+UtilityFunctions.vb <br>
 line 121 `If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP`<br>
