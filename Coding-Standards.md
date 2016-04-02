@@ -6,7 +6,7 @@
 // TODO: Investigate coding standard from DSP, C++ style not completely applicable? So also investigate 
 // Microsoft or other conventions maybe from Object Oriented programming (unit done in C#).
 
-### Naming Conventions
+#### Naming Conventions
 
 We will adhere to camelCase name formatting, except for capitalized classes and functions.
 
@@ -17,7 +17,8 @@ g: global <br>
 a: function argument <br>
 f: class field <br>
 a: arguments <br>
-    
+ 
+#### Common convention for C#   
 Everything else follows the C# coding standard found here
 https://msdn.microsoft.com/en-us/library/ff926074.aspx
 
