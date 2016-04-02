@@ -8,6 +8,7 @@ l: local
 g: global
 a: function argument
 f: class field
+a: arguments
     
 Everything else follows the C# coding standard found here
 https://msdn.microsoft.com/en-us/library/ff926074.aspx
