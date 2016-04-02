@@ -1,12 +1,14 @@
-//Looking good, working on updates right now. - Billy
+//Looking good, working on updates. - Billy
+//Should we elaborate or include examples from the msdn reference? 
 
 // Check my contributions and see update this please Billy :)
 
 // TODO: Investigate coding standard from DSP, C++ style not completely applicable? So also investigate 
 // Microsoft or other conventions maybe from Object Oriented programming (unit done in C#).
 
-## Naming Conventions
+### Naming Conventions
 
+######Prefix: name type <br>
 l: local <br>
 g: global <br>
 a: function argument <br>
