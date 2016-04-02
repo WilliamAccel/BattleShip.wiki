@@ -22,7 +22,7 @@ eg.
 
 var char gglobal = 'c';
 
-public class Class
+public class SomeClass
 {
     public int ffield = 0;
     
