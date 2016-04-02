@@ -22,11 +22,11 @@ a: arguments <br>
 Everything else follows the C# coding standard found here
 https://msdn.microsoft.com/en-us/library/ff926074.aspx
 
-In summary:
-Camel case
-Brackets on new lines
-Capitalize classes and functions
-Implicitly type local variables
+In summary:<br>
+Camel case <br>
+Brackets on new lines<br>
+Capitalize classes and functions<br>
+Implicitly type local variables<br>
 
 eg.
 
