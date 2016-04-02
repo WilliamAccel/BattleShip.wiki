@@ -21,6 +21,7 @@ Implicitly type local variables
 eg.
 
 '''c#
+
     var char gGlobal = 'c';
 
     public class Class
