@@ -3,7 +3,7 @@ Bugs that have been found in the code will be documented here. For future refere
 The following have been found in the original VB code.
 
 ### Bugs
-* ..
+* You may be able to consider commented out to prevent proper operation of the program a bug in the implementation process..
 * ...
 * ....
 
