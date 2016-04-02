@@ -5,6 +5,7 @@
 // TODO: Investigate coding standard from DSP, C++ style not completely applicable? So also investigate 
 // Microsoft or other conventions maybe from Object Oriented programming (unit done in C#).
 
+## Naming Conventions
 
 l: local <br>
 g: global <br>
@@ -23,7 +24,9 @@ Implicitly type local variables
 
 eg.
 
-    var char gGlobal = 'c';
+```cs
+
+var char gGlobal = 'c';
 
     public class Class
     {
@@ -34,3 +37,5 @@ eg.
             var lLocal = new SomeOtherClass();
         }
     };
+
+```
