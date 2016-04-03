@@ -14,7 +14,6 @@ To add clarity we will use a familiar name suffix system as used by Markus Lumpe
 ######Prefix: name type <br>
 l: local <br>
 g: global <br>
-a: function argument <br>
 f: class field <br>
 a: arguments <br>
  
