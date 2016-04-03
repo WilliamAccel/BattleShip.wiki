@@ -1,11 +1,3 @@
-//Looking good, working on updates. - Billy <br>
-//Maybe we can elaborate or include examples from the msdn reference? 
-
-// Check my contributions and see update this please Billy :)
-
-// TODO: Investigate coding standard from DSP, C++ style not completely applicable? So also investigate 
-// Microsoft or other conventions maybe from Object Oriented programming (unit done in C#).
-
 #### Naming Conventions
 
 We will adhere to camelCase name formatting, except for capitalized classes and functions.
