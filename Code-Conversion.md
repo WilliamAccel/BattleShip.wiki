@@ -1,18 +1,18 @@
 # Code Conversion - DRAFT
 
-From VB (Visual Basic) to C#.
-Would it be Visual Basic or Visual Basic .NET? I'd presume the latter.
+From Visual Basic.NET to C#.
 
 ## Considerations
 
-Looking into all aspects of how the syntax of each, functions, conditions,
-
-***
-### IF NOT VISUAL BASIC .NET
-It's to be noted that VB is an Object-based programming language, not Object-oriented! This means that 'Inheritance' and 'subtyping' aren't declared in these language, as they need to be in an Object-Oriented language.
-
-An eye out for where 'Inheritance' and 'subtyping' will be needed to declare in the OOP.
-***
+Looking into all aspects of how 
+* syntax
+* functions
+* conditions
+* classes
+* inheritcance
+* subtypes
+* private/public variables
+* ect.
 
 ## Rough Templates For Conversion
 
