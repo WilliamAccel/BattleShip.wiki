@@ -21,4 +21,4 @@ The following links that I've discovered will give a rough idea of what the end 
 * http://converter.telerik.com/
 * https://visualstudiogallery.msdn.microsoft.com/fab9aebd-a821-4480-b79f-73722535b3e4 (Thanks Will!)
 
-TODO: Enquire on which files are obsolete, so that the used code is converted, and saves time in not updating the obsolete code!
+TODO: Enquire which Visual Basic .NET files are obsolete, so that the used code is converted, and saves time in not updating the obsolete code.
