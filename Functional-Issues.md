@@ -32,11 +32,11 @@
 
 ## Highscore
 
-* Upon finishing a game, Highscore is shown, not able to imput initials for Highscore.
+* Upon finishing a game, High score is shown, not able to input initials for High score.
 * Are points really necessary for a battleship game?
 * Game statistics would be more appropriate to track, detailing which rounds played had the least turns, best hit-miss ratio etc.
 
 ## Settings 
 
 * Seems limited, and not as straight-forward for users to understand, setting tab should really be called 'difficulty' as that is the only content it contains.
-* Viewing Highscore from the Main Menu doesn't tell the user how to back, even though it's simply a click away.
+* Viewing High score from the Main Menu doesn't tell the user how to back, even though it's simply a click away.
