@@ -3,9 +3,15 @@ Bugs that have been found in the code will be documented here. For future refere
 The following have been found in the original VB code.
 
 ### Bugs
-* You may be able to consider commented out to prevent proper operation of the program a bug in the implementation process..
-* ...
-* ....
+* The compiler is listing the folllowing errors post code conversion.<br>
+src\Model\SeaGrid.cs(22,36): error CS0071: An explicit interface implementation of an event must use event accessor syntax <br>
+src\Model\SeaGrid.cs(22,44): error CS1519: Invalid token ';' in class, struct, or interface member declaration<br>
+src\Model\SeaGridAdapter.cs(32,3): error CS1024: Preprocessor directive expected<br>
+src\Model\SeaGridAdapter.cs(32,10): error CS1025: Single-line comment or end-of-line expected<br>
+src\Model\SeaGridAdapter.cs(81,3): error CS1024: Preprocessor directive expected<br>
+src\Model\SeaGridAdapter.cs(81,7): error CS1025: Single-line comment or end-of-line expected<br>
+src\Model\SeaGridAdapter.cs(55,36): error CS0071: An explicit interface implementation of an event must use event accessor syntax<br>
+src\Model\SeaGridAdapter.cs(55,44): error CS1519: Invalid token ';' in class, struct, or interface member declaration<br>
 
 ### Commented out code
 The following lines of code have been turned into comments and are therefore not being used.
