@@ -32,7 +32,7 @@ It would be helpful to serve as a TEMPLATE for what the code may look like in th
 
 ## CODE CONVERSION SOFTWARE
 
-This would be the preferred and most professional option for code conversion, 
+This would be the preferred and most professional option for code conversion, as this would be the most reliable of conversion methods that can be done on a computer.
 
 A recommendation from another team member that wasn't tasked with code conversion mentioned this to us, thinking it would be useful information for us 
 * https://visualstudiogallery.msdn.microsoft.com/fab9aebd-a821-4480-b79f-73722535b3e4
