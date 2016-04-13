@@ -11,3 +11,5 @@ show hits done by the other user in the same window.
 let user to create a profile so he can view his best.
 
 limit the shots. 
+
+special shots
