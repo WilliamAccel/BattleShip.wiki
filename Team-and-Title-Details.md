@@ -11,6 +11,6 @@
 - William Jackson 
  - ID: 7646135 
  - email: 7646135@student.swin.edu.au
-- Matthew Germon 
+- Matt G.
  - ID: 7617844  
  - email:7617844@student.swin.edu.au
